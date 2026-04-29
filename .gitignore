@@ -1,0 +1,8 @@
+# Build output
+release/
+
+# Dependencies
+node_modules/
+
+# pnpm
+.pnpm-store/
